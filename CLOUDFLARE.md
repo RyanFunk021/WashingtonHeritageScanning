@@ -19,7 +19,7 @@ This repo is public, so personal inboxes are written here as "your Gmail" and
   |---|---|
   | ryan@4thgenerationstudios.com | your Gmail |
   | info@4thgenerationstudios.com | your Gmail |
-  | iris@4thgenerationstudios.com | Iris's Gmail (**not yet**: see below) |
+  | iris@4thgenerationstudios.com | Iris's Gmail (verified and forwarding since 2026-11-21) |
   | no-reply@4thgenerationstudios.com | dropped |
 
   The catch-all is set to drop, so made-up addresses go nowhere.
@@ -59,8 +59,9 @@ address you hand out.
 
 ## Still to do
 
-1. **Iris:** click the verification link Cloudflare emailed to her Gmail. Then
-   the iris@ forward can be created (Claude can do it).
+1. **Iris, sending:** receiving works (verified 2026-11-21). To reply *as*
+   iris@, she sets up Gmail's **Send mail as** in her own Gmail, with an app
+   password from her own Google account (same steps as ryan@ below).
 2. **Reply as ryan@ from Gmail** (info@ is done, 2026-11-21). Gmail >
    Settings > Accounts and Import > **Send mail as** > Add another email
    address: ryan@4thgenerationstudios.com, SMTP server `smtp.gmail.com`
