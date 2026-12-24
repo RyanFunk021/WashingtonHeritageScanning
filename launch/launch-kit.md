@@ -65,7 +65,7 @@ Hi [name], it's Ryan. Thanks again for trusting me with your photos. I've opened
 Through the holidays, with the gift card image. The link is copied from the site.
 
 ```text
-For the parent with the shoeboxes in the closet: 4th Generation Studios gift cards are 20% off this holiday season. A $100 gift card is $80 right now, and it never expires. It's sent by email or text, and we'll handle the pickup whenever they're ready.
+For the parent with the shoeboxes in the closet: 4th Generation Studios gift cards are 20% off through January 6. A $100 gift card is $80 right now, and it never expires. It's sent by email or text, and we'll handle the pickup whenever they're ready.
 
 https://app.squareup.com/gift/MLBCCENTYS9MY/order
 ```
